@@ -6,10 +6,24 @@ The changes to the Tanmatsu port, one entry for each release in the
 the version is the one the app shows. For the changes to TIC-80 itself, see the
 [upstream releases](https://github.com/nesbox/TIC-80/releases).
 
-## Unreleased
+## Revision 9: 1.5.3405-dev (2026-12-25)
 
-- Built on upstream TIC-80 main, which is now on the 1.5 line. Upstream made
-  the drawing API and the vbank blit faster.
+- Built on upstream TIC-80 main of 13 December, which is on the 1.5 line.
+  The version shows the line and the commit count: 1.5.3405-dev.
+- Upstream made the drawing API and the vbank blit faster. `fire.tic` with a
+  frame counter runs at 38 fps on the badge. Revision 8 ran it at 34 fps.
+- The font has 160 glyphs and text is UTF-8. The code editor has the CHARMAP
+  picker for the characters that are not on the keyboard.
+- The drawing primitives can fill with two colours and
+  a 4x4 pattern.
+- A runtime error in a cart jumps to its line in the code editor.
+- A cart that the launcher started saves back to its own file.
+- Music: a tracker delay waits ticks, not rows, and a song that does not
+  loop ends at a backward jump.
+- The console can sign in to tic80.com, and the shelf shows the private carts
+  of the member.
+- The port has no changes of its own. The build links again on upstream main
+  since [#3295](https://github.com/nesbox/TIC-80/pull/3295).
 
 ## Revision 8: 1.4.3365-dev (2026-11-05)
 
